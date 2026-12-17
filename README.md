@@ -32,7 +32,7 @@ observations exist. Quiet weeks cost nothing.
 | **SA-OS + Hermes** — governed multi-agent operating system, running my own operations daily | implemented |
 | **Wakeworth** — SME valuation and matchmaking platform | production |
 | **AI Educator** — structured problem-solving and learning system | production |
-| **Mindscast** — product-grounded marketing content platform | in development |
+| **Mindscast** — product-grounded marketing content platform | released, free to try |
 | **Vigaro** — multi-agent dynamic defense | architecture stage |
 
 Most of these run as private products. What I open here are the **mechanisms** — the governance,
